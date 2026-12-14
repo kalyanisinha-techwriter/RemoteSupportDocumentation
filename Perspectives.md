@@ -1,6 +1,5 @@
 # Thought Process
-My Question: Why am i approaching the problem this way
-What I am looking for: 
+Initial steps: 
 - Identifying knowledge gaps
 - Challenging current assumptions and way of doing things
 - Evaluating alternatives
