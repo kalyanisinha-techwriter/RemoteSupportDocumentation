@@ -18,11 +18,11 @@ involved in developing remote support documentation.
 [User and Workflow Analysis](./User%20and%20Workflow%20Analysis.html)
 
 ### 3. Information Architecture
-[Information Architecture Design]https://github.com/kalyanisinha-techwriter/RemoteSupportDocumentation/blob/main/Information%20Architecture%20Design.md
+[Information Architecture Design](https://github.com/kalyanisinha-techwriter/RemoteSupportDocumentation/blob/main/Information%20Architecture%20Design.md)
 
 ### 4. Content and Interaction Design
-[Content Design and Interaction Design][(./Content%20Design%20and%20Interaction%20Design.html)](https://github.com/kalyanisinha-techwriter/RemoteSupportDocumentation/blob/main/Content%20Design%20and%20Interaction%20Design.md
+[Content Design and Interaction Design](https://github.com/kalyanisinha-techwriter/RemoteSupportDocumentation/blob/main/Content%20Design%20and%20Interaction%20Design.md
 )
 
 ### 5. Perspectives
-[Perspectives](./2.%20Perspectives.html)https://github.com/kalyanisinha-techwriter/RemoteSupportDocumentation/blob/main/2.%20Perspectives.md
+[Perspectives](https://github.com/kalyanisinha-techwriter/RemoteSupportDocumentation/blob/main/2.%20Perspectives.md)
