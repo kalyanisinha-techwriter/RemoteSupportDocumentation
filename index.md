@@ -35,5 +35,5 @@ involved in developing remote support documentation.
 )
 
 ### 9. Decisions
-[Decisions] (https://github.com/kalyanisinha-techwriter/RemoteSupportDocumentation/blob/main/Decisions.md
+[Decisions](https://github.com/kalyanisinha-techwriter/RemoteSupportDocumentation/blob/main/Decisions.md
 )
