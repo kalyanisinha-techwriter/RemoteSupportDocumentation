@@ -1,7 +1,4 @@
----
-layout: default
-title: Remote Support Documentation
----
+
 This project explores the content strategy,
 information architecture, and design decisions
 involved in developing remote support documentation.
