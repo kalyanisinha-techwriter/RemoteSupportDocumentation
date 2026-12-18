@@ -34,4 +34,6 @@ involved in developing remote support documentation.
 [User and Workflow Analysis](https://github.com/kalyanisinha-techwriter/RemoteSupportDocumentation/blob/main/User%20and%20Workflow%20Analysis.md
 )
 
-
+### 9. Decisions
+[Decisions] (https://github.com/kalyanisinha-techwriter/RemoteSupportDocumentation/blob/main/Decisions.md
+)
