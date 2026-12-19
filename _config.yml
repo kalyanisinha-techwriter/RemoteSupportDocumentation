@@ -1,0 +1,29 @@
+
+
+title: Remote Support Documentation
+
+description: >
+  Exploring content strategy, information architecture,
+  and user-centered design for remote technical support.
+
+url: "https://kalyanisinha-techwriter.github.io"
+baseurl: "/RemoteSupportDocumentation"
+
+remote_theme: just-the-docs/just-the-docs@v0.12.0
+
+plugins:
+  - jekyll-remote-theme
+
+search_enabled: true
+
+nav_enabled: true
+
+color_scheme: light
+
+heading_anchors: true
+
+aux_links:
+  "View on GitHub":
+    - "https://github.com/kalyanisinha-techwriter/RemoteSupportDocumentation"
+
+aux_links_new_tab: true
