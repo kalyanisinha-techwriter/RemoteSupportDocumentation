@@ -1,3 +1,10 @@
+YAML
+---
+layout: default
+title: README
+nav_exclude: true
+---
+
 # Remote Support Documentation
 - Documenting content-design process, challenges, and decisions 
 - Making decisions about how knowledge should be structured
