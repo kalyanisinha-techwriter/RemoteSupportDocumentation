@@ -1,9 +1,3 @@
-YAML
----
-layout: default
-title: Problem Definition and Context
-nav_order: 2
----
 
 # Documenting strategic decisions
 - Decision: Design the document around remote diagnostic conversations rather than traditional service-manual procedures.
