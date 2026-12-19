@@ -1,9 +1,3 @@
-YAML
----
-layout: default
-title: User and Workflow Analysis
-nav_order: 3
----
 
 # Objective: Understand how troubleshooting happens during a live support call
 
