@@ -1,9 +1,3 @@
-YAML
----
-layout: default
-title: Knowledge Analysis and Diagnostic Reasoning
-nav_order: 6
----
 
 ## Process
 
