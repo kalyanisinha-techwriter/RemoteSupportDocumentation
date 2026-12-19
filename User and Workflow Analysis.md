@@ -1,5 +1,5 @@
 
-# Objective: Understand how troubleshooting happens during a live support call
+# Understand how troubleshooting happens during a live support call
 
 - Am hoping this establishes the foundation of my content strategy.
 - A particularly important distinction in remote troubleshooting:
