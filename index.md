@@ -1,4 +1,31 @@
 
+---
+layout: default
+title: Home
+nav_order: 1
+permalink: /
+---
+# Remote Support Documentation
+
+## Project Overview
+
+This project explores the content strategy,
+information architecture, and design decisions
+involved in developing remote technical support
+documentation.
+
+## Documentation
+
+The documentation covers the following areas:
+
+- Problem Definition and Context
+- User and Workflow Analysis
+- Information Architecture Design
+- Content Design and Interaction Design
+- Knowledge Analysis and Diagnostic Reasoning
+- Decision Documentation and Trade-off Analysis
+- Perspectives
+
 This project explores the content strategy,
 information architecture, and design decisions
 involved in developing remote support documentation.
