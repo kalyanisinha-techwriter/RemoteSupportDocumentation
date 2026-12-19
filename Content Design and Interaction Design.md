@@ -1,10 +1,3 @@
-YAML
----
-layout: default
-title: Content Design and Interaction Design
-nav_order: 5
----
-
 ## Objective 
 Define how information should be presented during live troubleshooting.
 
