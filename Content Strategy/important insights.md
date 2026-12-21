@@ -1,0 +1,20 @@
+## Insights
+- A diagnostic instruction is incomplete without its outcome.
+- Technical accuracy alone does not guarantee usability.
+- Troubleshooting content needs explicit audience boundaries.
+
+## approach
+ - Area :  User-centered troubleshooting
+ - Contnet Design Principle: Design instructions around the user's actual workflow.
+ - Area : Decision-based content
+ - Contnet Design Principle: Every diagnostic check should have an interpretation and actionable next step.
+- Area : Information architecture
+- Contnet Design Principle: Organize information according to its purpose and relationship to other content.
+ - Area : Audience awareness
+ - Contnet Design Principle: Define the intended audience and establish boundaries for troubleshooting and escalation.
+ - Area : Content accuracy
+  - Contnet Design Principle: Validate technical meaning rather than simply rewriting source material.
+ - Area :  Content usability
+  - Contnet Design Principle:  Validate content structures with representative users.
+  - Area : Knowledge governance
+  - Contnet Design Principle: Consider content maintenance and lifecycle requirements alongside publication.
