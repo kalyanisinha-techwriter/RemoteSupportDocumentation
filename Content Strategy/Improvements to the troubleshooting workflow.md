@@ -18,7 +18,7 @@
                             Technical review
     These connect content architecture with the operational requirements of service knowledge management.
     
-    ### Overall impact on the documentation experience
+   ### Overall impact on the documentation experience
             - Findability: Titles and metadata better reflect the user's problem or task.
             - Comprehension: Instructions explain technical conditions and expected outcomes.
             - Actionability: Diagnostic results lead to corrective actions or escalation.
