@@ -1,4 +1,4 @@
-## Some examples
+## Improvements to the workflow intended
 
 ### Converting diagnostic checks into decision points
         - Workflow benefit:
