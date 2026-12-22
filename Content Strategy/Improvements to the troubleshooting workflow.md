@@ -1,18 +1,21 @@
 ## Some examples
 
 - Converting diagnostic checks into decision points
-        - Workflow benefit: The support specialist can move from observation to interpretation to action without having to infer the next step.
+        - Workflow benefit:
+          - The support specialist can move from observation to interpretation to action without having to infer the next step.
 - Establishing troubleshooting boundaries
-        - Workflow benefit: The procedure makes escalation criteria explicit and avoids directing users into troubleshooting outside the intended scope.
+        - Workflow benefit:
+          - The procedure makes escalation criteria explicit and avoids directing users into troubleshooting outside the intended scope.
   - Grouping related diagnostic activities
-          - Workflow benefit: Related checks become a coherent diagnostic sequence rather than disconnected instructions.
+          - Workflow benefit:
+            - Related checks become a coherent diagnostic sequence rather than disconnected instructions.
    -Improvements to content architecture and governance
-        - several decisions that affect the broader knowledge system :
-    Audience definition
-    Metadata accuracy
-    Content maintainability
-    User validation
-    Technical review
+        - Decisions that affect the broader knowledge system:
+                            Audience definition
+                            Metadata accuracy
+                            Content maintainability
+                            User validation
+                            Technical review
 
     These connect content architecture with the operational requirements of service knowledge management.
 
