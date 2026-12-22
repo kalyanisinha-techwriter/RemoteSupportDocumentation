@@ -7,9 +7,8 @@
      - Area :  User-centered troubleshooting
      - Content Design Principle: Design instructions around the user's actual workflow.
 ## Approach
- 
-                    - Area : Decision-based content
-                    - Contnet Design Principle: Every diagnostic check should have an interpretation and actionable next step.
+      - Area : Decision-based content
+     - Contnet Design Principle: Every diagnostic check should have an interpretation and actionable next step.
 - Area : Information architecture
 - Content Design Principle: Organize information according to its purpose and relationship to other content.
  - Area : Audience awareness
