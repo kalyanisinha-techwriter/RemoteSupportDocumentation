@@ -1,8 +1,8 @@
 ## Some examples
 
 ### Converting diagnostic checks into decision points
-  - Workflow benefit:
-       - The support specialist can move from observation to interpretation to action without having to infer the next step.
+        - Workflow benefit:
+         - The support specialist can move from observation to interpretation to action without having to infer the next step.
 ### Establishing troubleshooting boundaries
         - Workflow benefit:
           - The procedure makes escalation criteria explicit and avoids directing users into troubleshooting outside the intended scope.
