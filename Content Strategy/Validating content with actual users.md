@@ -1,4 +1,4 @@
-## validating content
+## Validating Content
 
 ## My proposal
 - create a troubleshooting article and review it with a phone-support specialist.
