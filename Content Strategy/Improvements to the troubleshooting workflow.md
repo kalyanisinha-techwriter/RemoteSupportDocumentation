@@ -16,11 +16,10 @@
                             Content maintainability
                             User validation
                             Technical review
-
     These connect content architecture with the operational requirements of service knowledge management.
-
+    
     ### Overall impact on the documentation experience
-    - Findability: Titles and metadata better reflect the user's problem or task.
-    - Comprehension: Instructions explain technical conditions and expected outcomes.
-    - Actionability: Diagnostic results lead to corrective actions or escalation.
-    - Workflow efficiency: Support specialists encounter relevant instructions in the order needed during troubleshooting.
+            - Findability: Titles and metadata better reflect the user's problem or task.
+            - Comprehension: Instructions explain technical conditions and expected outcomes.
+            - Actionability: Diagnostic results lead to corrective actions or escalation.
+            - Workflow efficiency: Support specialists encounter relevant instructions in the order needed during troubleshooting.
