@@ -1,7 +1,7 @@
 ## Validating Content
 
 ## My proposal
-- create a troubleshooting article and review it with a phone-support specialist.
+- Create a troubleshooting article and review it with a phone-support specialist.
 - Purpose: Determine whether the format makes sense to the intended user before improving, discarding, or redesigning it.
 
 ### Strategic significance
