@@ -1,6 +1,6 @@
 ## Diagnostic questions
 
-Critical question asked: Is a checklist of diagnostic questions sufficient if it does not guide the specialist towards the intended outcome?
+Critical question: Is a checklist of diagnostic questions enough to guide the specialist towards the intended outcome?
 
 ### Strategic significance of the critical question
 
